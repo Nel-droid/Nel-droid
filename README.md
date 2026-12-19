@@ -16,7 +16,9 @@
 
 ### About
 
-I build web applications — see [cdi-practice.uz](https://cdi-practice.uz) — and test other people's for a living. Published security researcher — I find vulnerabilities, weaponize a PoC to prove they're real, and disclose responsibly. No bug counts until it's reproduced.
+I ship web apps ([cdi-practice.uz](https://cdi-practice.uz)) and break them for a living. I find vulnerabilities, weaponize a PoC to prove they're real, and disclose responsibly. No bug counts until it's reproduced.
+
+This page is where I keep track of what I've shipped and what I've found.
 
 ---
 
@@ -40,60 +42,39 @@ I build web applications — see [cdi-practice.uz](https://cdi-practice.uz) — 
 
 ---
 
-### Independent Security Assessments
+### Authorized engagements
 
-Authorized black-box engagements. Reports delivered with CVSS 3.1 scoring, CWE/OWASP mapping, attack-chain analysis, and prioritized remediation.
+A few of the black-box assessments I've run against real systems. Reports stay confidential; headlines only.
 
-| Engagement | Date | Findings | Headline issue |
-|---|---|---|---|
-| Civic Government Platform (UZ) | Sep 2026 | 16 | Unauthenticated DB-write endpoint → stored XSS, full back-end source disclosure, wildcard CORS |
-| Private University App Server (UZ) | Sep 2026 | multiple | EOL Apache/OpenSSL stack, Cross-Site Tracing via enabled TRACE, deprecated TLS 1.0/1.1 |
-| Private Healthcare Platform (UZ) | Nov 2026 | 5 | Static API bearer token hardcoded in public JS → full CMS read access to any visitor |
+- **Civic government platform (UZ)** — 16 findings. Unauthenticated DB-write endpoint, stored XSS, full back-end source disclosure, wildcard CORS.
+- **Private healthcare platform (UZ)** — 5 findings. Static API bearer token hardcoded in public JS, granting read access to the CMS from any visitor.
+- **University app server (UZ)** — EOL Apache/OpenSSL stack, Cross-Site Tracing via enabled `TRACE`, deprecated TLS 1.0/1.1.
 
 ---
 
-### Certifications
+### Lab work
 
-[![CRTA](https://img.shields.io/badge/CRTA-CyberWarFare%20Labs-red?style=flat-square)](https://cyberwarfare.live/)
-[![WEB-RTA](https://img.shields.io/badge/WEB--RTA-CyberWarFare%20Labs-red?style=flat-square)](https://cyberwarfare.live/)
-[![C3SA](https://img.shields.io/badge/C3SA-CyberWarFare%20Labs-red?style=flat-square)](https://cyberwarfare.live/)
-[![CSF](https://img.shields.io/badge/CSF-CyberWarFare%20Labs-red?style=flat-square)](https://cyberwarfare.live/)
-[![ISC2 CC](https://img.shields.io/badge/ISC2-Certified%20in%20Cybersecurity-0066CC?style=flat-square)](https://www.isc2.org/certifications/cc)
-[![Fortinet NSE 4](https://img.shields.io/badge/Fortinet-NSE%204-ee2e24?style=flat-square)](https://training.fortinet.com/)
-[![Fortinet NSE 1-3](https://img.shields.io/badge/Fortinet-NSE%201%E2%80%933-ee2e24?style=flat-square)](https://training.fortinet.com/)
-[![RED-0](https://img.shields.io/badge/RED--0-Haad%20Training-black?style=flat-square)](https://haad.uz/)
-[![HPTC](https://img.shields.io/badge/HPTC-RED--1-black?style=flat-square)](https://haad.uz/)
+[E1dorb3k](https://app.hackthebox.com/profile/overview) on Hack The Box — **Master** rank.
 
----
-
-### Hack The Box — [E1dorb3k](https://app.hackthebox.com/profile/overview) (Master)
-
-- **Mini Pro Labs:** Puppet, Mythical
-- **Fortresses:** Jet, Akerva, AWS
-- **CTF:** DEADFACE 2026 — Operation Kingmaker (Cyber Hacktics), Oct 2026
+- Pro Labs: Puppet, Mythical
+- Fortresses: Jet, Akerva, AWS
+- CTF: DEADFACE 2026 (Operation Kingmaker, Cyber Hacktics)
 
 ---
 
 ### Stack
 
-**Offensive Security** · Burp Suite · ffuf · sqlmap · Nmap · Metasploit · BloodHound · NetExec · Kali Linux
-**Testing scope** · Web App · Network · API · Access Control · Auth & Session · Active Directory · Cloud · OSINT
+**Offense** · Burp Suite · ffuf · sqlmap · Nmap · Metasploit · BloodHound · NetExec · Kali
+**Scope** · Web · Network · API · Access Control · Auth & Session · Active Directory · Cloud · OSINT
 **Code** · Python · Bash · JavaScript · React · Supabase · Vercel
 
 ---
 
-### Current Work
+### Credentials
 
-- Independent security research & coordinated disclosure (via [VulnCheck](https://vulncheck.com) and [TuranSec](https://turansec.com))
-- Authorized penetration testing engagements
-- Building [cdi-practice.uz](https://cdi-practice.uz) — computer-delivered IELTS practice platform (React + Supabase RLS + JWT)
-
----
-
-### Education
-
-**Webster University Tashkent** — B.S. Computer Science, Cybersecurity focus · *Fall 2023 – May 2028 (expected)*
-**Haad Cybersecurity Training Center** — 10-month intensive penetration testing program · *2025 – Aug 2026*
+<sub>
+CRTA · WEB-RTA · C3SA · CSF · ISC2 CC · Fortinet NSE 1–4 · RED-0 · HPTC
+</sub>
 
 ---
 
