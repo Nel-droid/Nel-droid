@@ -32,7 +32,9 @@ I build web applications — see [cdi-practice.uz](https://cdi-practice.uz) — 
 | [CVE-2026-72585](https://www.cve.org/CVERecord?id=CVE-2026-72585) | Grafana | Improper Access Control (CWE-284) — Editor role deletes protected contact points (bypass of CVE-2026-21724 fix) | 6.5 Medium | [write-up](https://github.com/Nel-droid/CVE-2026-72585-PoC) |
 | [CVE-2026-71205](https://www.cve.org/CVERecord?id=CVE-2026-71205) | changedetection.io | Missing Rate Limiting (CWE-307) — unlimited `/login` brute-force | 6.5 Medium | [write-up](https://github.com/Nel-droid/CVE-2026-71205-PoC) |
 | [CVE-2026-71204](https://www.cve.org/CVERecord?id=CVE-2026-71204) | changedetection.io | Improper Access Control (CWE-284) — blind-merge settings mass-assignment | 6.2 Medium | [write-up](https://github.com/Nel-droid/CVE-2026-71204-PoC) |
+| [CVE-2026-73525](https://www.cve.org/CVERecord?id=CVE-2026-73525) | Hi.Events | Formula Injection (CWE-1236) — unauthenticated CSV/spreadsheet formula injection in organizer exports (< 1.11.1-beta) | 6.1 Medium | [record](https://www.cve.org/CVERecord?id=CVE-2026-73525) |
 | [CVE-2026-71203](https://www.cve.org/CVERecord?id=CVE-2026-71203) | changedetection.io | Missing Authentication (CWE-306) — unauthenticated OpenAPI schema disclosure | 5.3 Medium | [write-up](https://github.com/Nel-droid/CVE-2026-71203-PoC) |
+| [CVE-2026-73528](https://www.cve.org/CVERecord?id=CVE-2026-73528) | BookLore | Missing Authorization (CWE-862) — 6 `bookId`-keyed endpoints omit `@CheckBookAccess` (≤ 2.4.0) | 4.3 Medium | [record](https://www.cve.org/CVERecord?id=CVE-2026-73528) |
 
 *CNA: Turan Security · full record: [cve.org search](https://www.cve.org/CVERecord/SearchResults?query=Eldor+Nabijonov)*
 
