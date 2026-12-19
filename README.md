@@ -38,7 +38,7 @@ This page is where I keep track of what I've shipped and what I've found.
 | [CVE-2026-71203](https://www.cve.org/CVERecord?id=CVE-2026-71203) | changedetection.io | Missing Authentication (CWE-306) — unauthenticated OpenAPI schema disclosure | 5.3 Medium | [write-up](https://github.com/Nel-droid/CVE-2026-71203-PoC) |
 | [CVE-2026-73528](https://www.cve.org/CVERecord?id=CVE-2026-73528) | BookLore | Missing Authorization (CWE-862) — 6 `bookId`-keyed endpoints omit `@CheckBookAccess` (≤ 2.4.0) | 4.3 Medium | [record](https://www.cve.org/CVERecord?id=CVE-2026-73528) |
 
-*CNA: Turan Security · full record: [cve.org search](https://www.cve.org/CVERecord/SearchResults?query=Eldor+Nabijonov)*
+*Disclosed through [VulnCheck](https://vulncheck.com) (primary) and [Turan Security](https://turansec.com) · full record: [cve.org search](https://www.cve.org/CVERecord/SearchResults?query=Eldor+Nabijonov)*
 
 ---
 
