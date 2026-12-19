@@ -2,7 +2,7 @@
 
 <!-- ─── typing banner ─── -->
 <a href="https://nel-droid.github.io/Resume/">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fraunces&size=48&pause=1200&color=E0E0E0&center=true&vCenter=true&width=720&height=72&lines=Eldor+Nabijonov;Offensive+security+researcher;I+find+bugs+that+ship+in+production." alt="Eldor Nabijonov — Offensive security researcher" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fraunces&size=42&pause=1200&color=E0E0E0&center=true&vCenter=true&width=900&height=72&lines=Eldor+Nabijonov;Offensive+security+researcher;I+find+bugs+that+ship+in+production." alt="Eldor Nabijonov — Offensive security researcher" />
 </a>
 
 <br/>
