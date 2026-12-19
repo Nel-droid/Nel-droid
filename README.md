@@ -57,7 +57,7 @@ A few of the black-box assessments I've run against real systems. Reports stay c
 [E1dorb3k](https://app.hackthebox.com/profile/overview) on Hack The Box — **Master** rank.
 
 - Pro Labs: Puppet, Mythical
-- Fortresses: Jet, Akerva, AWS
+- Fortresses: Jet, Akerva, AWS, Faraday, Context
 - CTF: DEADFACE 2026 (Operation Kingmaker, Cyber Hacktics)
 
 ---
