@@ -1,21 +1,21 @@
 <div align="center">
 
 <!-- ─── typing banner ─── -->
-<a href="https://nel-droid.github.io/Resume/">
+<a href="https://cipheryx.github.io/Resume/">
   <img src="https://readme-typing-svg.demolab.com/?font=Fraunces&size=42&pause=1200&color=E0E0E0&center=true&vCenter=true&width=900&height=72&lines=Eldor+Nabijonov;Offensive+security+researcher;I+find+bugs+that+ship+in+production." alt="Eldor Nabijonov — Offensive security researcher" />
 </a>
 
 <br/>
 
 <!-- ─── status row ─── -->
-<a href="https://nel-droid.github.io/Resume/#research"><img src="https://img.shields.io/badge/CVEs-Published-D8362A?style=for-the-badge&labelColor=0C0D10" alt="Published CVEs" /></a>
+<a href="https://cipheryx.github.io/Resume/#research"><img src="https://img.shields.io/badge/CVEs-Published-D8362A?style=for-the-badge&labelColor=0C0D10" alt="Published CVEs" /></a>
 <a href="https://app.hackthebox.com/users/E1dorb3k"><img src="https://img.shields.io/badge/Hack%20The%20Box-Master-9FEF00?style=for-the-badge&labelColor=0C0D10&logo=hackthebox&logoColor=9FEF00" alt="HTB Master" /></a>
 <a href="https://www.linkedin.com/in/eldor-nabijonov/"><img src="https://img.shields.io/badge/Now-Cyber%20Security%20Specialist%20%40%20Stonex-E3A62C?style=for-the-badge&labelColor=0C0D10" alt="Now at Stonex" /></a>
 
 <br/><br/>
 
 <!-- ─── socials ─── -->
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF0000?style=flat-square&logo=githubpages&logoColor=white&labelColor=0C0D10)](https://nel-droid.github.io/Resume/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF0000?style=flat-square&logo=githubpages&logoColor=white&labelColor=0C0D10)](https://cipheryx.github.io/Resume/)
 [![Website](https://img.shields.io/badge/cdi--practice.uz-000000?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0C0D10)](https://cdi-practice.uz)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0C0D10)](https://www.linkedin.com/in/eldor-nabijonov/)
 [![Telegram](https://img.shields.io/badge/@ne__th__y__ch-2CA5E0?style=flat-square&logo=telegram&logoColor=white&labelColor=0C0D10)](https://t.me/ne_th_y_ch)
@@ -44,7 +44,7 @@ Coordinated disclosure through **VulnCheck** and **Turan Security**.
 <tr>
 <td width="33%" valign="top">
 
-**📑 [Portfolio](https://nel-droid.github.io/Resume/)**
+**📑 [Portfolio](https://cipheryx.github.io/Resume/)**
 
 An archival view of every published CVE, authorized assessment and lab engagement — CVSS vectors, CWE tags, and the record each entry links to.
 
