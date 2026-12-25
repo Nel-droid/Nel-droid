@@ -71,7 +71,7 @@ A computer-delivered IELTS practice platform — Cambridge Reading / Listening /
 ### 🔬 Published CVEs
 
 <details>
-<summary><b>Full table — 11 CVEs across Planka, Shiori, Rundeck, Plainpad, Grafana, changedetection.io, Hi.Events, BookLore</b></summary>
+<summary><b>Full table — CVEs across Planka, Shiori, Rundeck, Plainpad, changedetection.io, Hi.Events, BookLore</b></summary>
 
 <br/>
 
@@ -82,7 +82,6 @@ A computer-delivered IELTS practice platform — Cambridge Reading / Listening /
 | [CVE-2026-106056](https://www.cve.org/CVERecord?id=CVE-2026-106056) | Rundeck | OS Command Injection (CWE-78) — `CLIUtils.quoteWindowsCMDArg()` fails to sanitize job options on Windows nodes | **7.7 High** | [record](https://www.cve.org/CVERecord?id=CVE-2026-106056) |
 | [CVE-2026-105834](https://www.cve.org/CVERecord?id=CVE-2026-105834) | Rundeck | Path Traversal (CWE-22) — `resources.source.N.config.file` allows reading arbitrary server files | **7.1 High** | [record](https://www.cve.org/CVERecord?id=CVE-2026-105834) |
 | [CVE-2026-73529](https://www.cve.org/CVERecord?id=CVE-2026-73529) | Plainpad | Missing Rate Limiting (CWE-307) — unlimited `/v1/sessions` login brute-force | 6.9 Medium | [record](https://www.cve.org/CVERecord?id=CVE-2026-73529) |
-| [CVE-2026-72585](https://www.cve.org/CVERecord?id=CVE-2026-72585) | Grafana | Improper Access Control (CWE-284) — Editor role deletes protected contact points (bypass of CVE-2026-21724 fix) | 6.5 Medium | [PoC](https://github.com/Nel-droid/CVE-2026-72585-PoC) |
 | [CVE-2026-71205](https://www.cve.org/CVERecord?id=CVE-2026-71205) | changedetection.io | Missing Rate Limiting (CWE-307) — unlimited `/login` brute-force | 6.5 Medium | [PoC](https://github.com/Nel-droid/CVE-2026-71205-PoC) |
 | [CVE-2026-71204](https://www.cve.org/CVERecord?id=CVE-2026-71204) | changedetection.io | Improper Access Control (CWE-284) — blind-merge settings mass-assignment | 6.2 Medium | [PoC](https://github.com/Nel-droid/CVE-2026-71204-PoC) |
 | [CVE-2026-73525](https://www.cve.org/CVERecord?id=CVE-2026-73525) | Hi.Events | Formula Injection (CWE-1236) — unauthenticated CSV/spreadsheet formula injection in organizer exports (< 1.11.1-beta) | 6.1 Medium | [record](https://www.cve.org/CVERecord?id=CVE-2026-73525) |
